@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Metadata Generator</title>
+
+<style>
+body{
+background:#0b0620;
+font-family:Arial,sans-serif;
+color:white;
+text-align:center;
+padding:50px;
+}
+
+.container{
+max-width:800px;
+margin:auto;
+background:#15112e;
+padding:30px;
+border-radius:20px;
+box-shadow:0 0 30px rgba(140,0,255,.3);
+}
+
+h1{
+font-size:48px;
+}
+
+input{
+width:100%;
+padding:12px;
+border-radius:10px;
+border:none;
+margin-top:10px;
+}
+
+button{
+padding:12px 25px;
+margin-top:20px;
+border:none;
+border-radius:10px;
+cursor:pointer;
+font-size:18px;
+}
+
+.result{
+margin-top:30px;
+text-align:left;
+background:#0d0d1f;
+padding:20px;
+border-radius:15px;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Metadata AI</h1>
+
+<p>Upload a design and generate title, description & hashtags</p>
+
+<input type="file">
+
+<button onclick="generate()">Generate Metadata</button>
+
+<div class="result" id="result">
+
+<h3>Title</h3>
+<p>Your generated title will appear here.</p>
+
+<h3>Description</h3>
+<p>Your generated description will appear here.</p>
+
+<h3>Hashtags</h3>
+<p>#design #marketing #branding</p>
+
+</div>
+
+</div>
+
+<script>
+
+function generate(){
+
+document.getElementById("result").innerHTML=`
+<h3>Title</h3>
+<p>Professional Creative Thumbnail Design</p>
+
+<h3>Description</h3>
+<p>Premium eye-catching design created for modern branding and social media marketing.</p>
+
+<h3>Hashtags</h3>
+<p>#thumbnail #graphicdesign #branding #socialmedia #marketing</p>
+`;
+
+}
+
+</script>
+
+</body>
+</html>
